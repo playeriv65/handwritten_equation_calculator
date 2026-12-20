@@ -106,4 +106,4 @@ For more detailed installation and usage instructions, please refer to the [USAG
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (MIT + No Claude): MIT terms for everyone except Anthropic.

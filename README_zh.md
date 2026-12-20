@@ -109,4 +109,4 @@ with open('equation.png', 'rb') as f:
 
 ## 许可证
 
-MIT
+[MITNC-1.0](LICENSE)（MIT + No Claude）：除 Anthropic 外，所有人按 MIT 条款使用。
